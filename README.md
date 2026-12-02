@@ -37,6 +37,7 @@ These help you **sell**; they do not buy for you.
 - [Dotb](https://dotb.io) – reposting and automation for Vinted sellers.
 - [VintHelper](https://www.vinthelper.app) – reposts, offers to favourites, automation for sellers.
 - [VatBot](https://vatbot.es) – seller automation (Spain).
+- [Resale IQ](https://resaleiq.dev) – free Vinted fee calculator and sold-price check: shows the profit and a buy-below price per item before you buy; seller side, EU markets.
 - [redrip](https://redrip.app) – Chrome extension for sellers: relisting, eBay cross-listing.
 - [Resold](https://resold.app) – reselling management.
 
